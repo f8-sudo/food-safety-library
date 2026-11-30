@@ -29,3 +29,35 @@ for (const filter of filters) {
     update();
   });
 }
+
+const bookStage = document.querySelector('.book-stage');
+const angleButton = document.querySelector('.book-angle');
+angleButton.addEventListener('click', () => {
+  const showSpine = bookStage.toggleAttribute('data-spine');
+  angleButton.setAttribute('aria-pressed', String(showSpine));
+});
+angleButton.hidden = false;
+
+const sample = document.querySelector('.sample-card');
+const sampleQuestion = sample.querySelector('.sample-question');
+const sampleFallback = sample.querySelector('details');
+const sampleAnswer = sampleFallback.querySelector('#sample-answer');
+const reviewFaces = sample.querySelector('.review-faces');
+const reviewButton = sample.querySelector('.review-button');
+
+sampleAnswer.classList.add('review-face', 'review-back');
+reviewFaces.append(sampleAnswer);
+sample.setAttribute('data-enhanced', '');
+sampleFallback.hidden = true;
+reviewButton.hidden = false;
+
+function showAnswer(visible) {
+  sample.classList.toggle('is-flipped', visible);
+  sampleQuestion.setAttribute('aria-hidden', String(visible));
+  sampleAnswer.setAttribute('aria-hidden', String(!visible));
+  reviewButton.setAttribute('aria-expanded', String(visible));
+  reviewButton.textContent = visible ? 'أعد عرض السؤال' : 'اقلب البطاقة';
+}
+
+showAnswer(sampleFallback.open);
+reviewButton.addEventListener('click', () => showAnswer(!sample.classList.contains('is-flipped')));
