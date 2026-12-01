@@ -17,8 +17,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="theme.css?v=artifact">
-  <script src="library.js?v=artifact" defer></script>
+  <link rel="stylesheet" href="theme.css?v=guides">
+  <script src="library.js?v=guides" defer></script>
 </head>
 
 <body class="bg-cream-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 transition-colors duration-300 medical-pattern selection:bg-emerald-600 selection:text-white">
@@ -105,7 +105,7 @@
                 اقرأ الكتاب الآن
               </a>
               <a href="#library" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-2xl bg-white dark:bg-slate-900 text-emerald-900 dark:text-emerald-200 border border-emerald-900/15 dark:border-emerald-400/20 font-bold hover:bg-emerald-50 dark:hover:bg-slate-800 transition-all shadow-sm">
-                تصفّح الملفات الثمانية
+                الأدلة الإرشادية المصوّرة
               </a>
               <a href="#practice" class="inline-flex items-center gap-1.5 px-4 py-3 text-sm font-bold text-gold-600 dark:text-gold-400 hover:underline">
                 راجع بالبطاقات
@@ -152,51 +152,27 @@
       </div>
     </section>
 
-    <!-- 3. قسم الملفات التدريبية (8 ملفات + تصفية + بحث) -->
+    <!-- 3. قسم الأدلة -->
     <section id="library" aria-labelledby="library-title" class="py-16 sm:py-20 bg-white/60 dark:bg-slate-900/40 border-y border-emerald-900/10 dark:border-emerald-400/10">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
-        <!-- رأس القسم وأزرار التصفية -->
-        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
-          <div>
-            <span class="text-xs font-extrabold uppercase tracking-wider text-emerald-700 dark:text-emerald-400 block mb-1">الأدلة الإرشادية المصوّرة</span>
-            <h2 id="library-title" class="font-display text-3xl sm:text-4xl font-black text-emerald-950 dark:text-white">الملفات التدريبية</h2>
-          </div>
-
-          <!-- أزرار التصفية حسب الموضوع -->
-          <div class="filters flex flex-wrap items-center gap-2" role="group" aria-label="تصفية حسب الموضوع">
-            <button type="button" aria-pressed="true" data-filter="all" class="filter-btn px-4 py-2 rounded-xl text-sm font-bold transition-all bg-emerald-700 text-white shadow-md shadow-emerald-700/20">
-              كل الملفات
-            </button>
-            <button type="button" aria-pressed="false" data-filter="النظافة الشخصية" class="filter-btn px-4 py-2 rounded-xl text-sm font-bold transition-all bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-emerald-900/10 dark:border-emerald-400/15 hover:bg-emerald-50 dark:hover:bg-slate-800">
-              النظافة الشخصية
-            </button>
-            <button type="button" aria-pressed="false" data-filter="سلامة الغذاء" class="filter-btn px-4 py-2 rounded-xl text-sm font-bold transition-all bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-emerald-900/10 dark:border-emerald-400/15 hover:bg-emerald-50 dark:hover:bg-slate-800">
-              سلامة الغذاء
-            </button>
-            <button type="button" aria-pressed="false" data-filter="بيئة العمل" class="filter-btn px-4 py-2 rounded-xl text-sm font-bold transition-all bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-300 border border-emerald-900/10 dark:border-emerald-400/15 hover:bg-emerald-50 dark:hover:bg-slate-800">
-              بيئة العمل
-            </button>
-          </div>
-        </div>
-
-        <!-- عداد النتائج الحي -->
-        <div class="flex items-center justify-between mb-6">
-          <p id="results" role="status" class="text-sm font-bold text-emerald-800 dark:text-emerald-300 bg-emerald-100/70 dark:bg-emerald-900/40 px-3.5 py-1 rounded-lg">
-            عرض ٨ ملفات تدريبية
-          </p>
+        <div class="flex flex-wrap items-end justify-between gap-4 mb-8">
+          <h2 id="library-title" class="font-display text-3xl sm:text-4xl font-black text-emerald-950 dark:text-white">الأدلة الإرشادية المصوّرة</h2>
+          <p class="text-sm font-bold text-emerald-800 dark:text-emerald-300">عرض ٨ ملفات تدريبية</p>
         </div>
 
         <!-- شبكة الملفات التدريبية الثمانية -->
         <div id="catalog-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
 
           <!-- 1. أدوات الحماية الشخصية -->
-          <article class="material group bg-white dark:bg-slate-900 rounded-2xl border border-emerald-900/10 dark:border-emerald-400/15 overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col" data-group="النظافة الشخصية">
-            <a href="reader.html?file=ppe" aria-label="اقرأ أدوات الحماية الشخصية" class="relative block aspect-[3/4] max-h-64 overflow-hidden bg-cream-100 dark:bg-slate-800">
-              <img src="thumbnails/ppe.jpg" width="163" height="230" alt="غلاف أدوات الحماية الشخصية" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-              <span class="absolute top-3 right-3 px-2.5 py-1 rounded-lg text-xs font-bold bg-emerald-900/85 text-white backdrop-blur-sm">النظافة الشخصية</span>
-              <span class="absolute bottom-3 left-3 px-2.5 py-1 rounded-lg text-xs font-bold bg-white/90 dark:bg-slate-950/90 text-slate-800 dark:text-slate-200 shadow-sm">صفحة واحدة</span>
+          <article class="material group bg-white dark:bg-slate-900 rounded-2xl border border-emerald-900/10 dark:border-emerald-400/15 overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col">
+            <a href="reader.html?file=ppe" aria-label="اقرأ أدوات الحماية الشخصية" class="block aspect-[3/4] bg-white">
+              <img src="thumbnails/ppe.jpg?v=guides" width="793" height="1048" alt="غلاف أدوات الحماية الشخصية" loading="lazy" class="w-full h-full object-contain">
             </a>
+            <div class="flex flex-wrap items-center justify-between gap-2 border-t border-slate-100 dark:border-slate-800 px-5 pt-3 text-xs font-bold text-slate-600 dark:text-slate-300">
+              <span>النظافة الشخصية</span>
+              <span>صفحة واحدة</span>
+            </div>
             <div class="p-5 flex-1 flex flex-col justify-between">
               <div>
                 <h3 class="font-display font-bold text-lg text-emerald-950 dark:text-white group-hover:text-emerald-700 dark:group-hover:text-emerald-400 transition-colors">
@@ -216,12 +192,14 @@
           </article>
 
           <!-- 2. الممارسات الخاطئة -->
-          <article class="material group bg-white dark:bg-slate-900 rounded-2xl border border-emerald-900/10 dark:border-emerald-400/15 overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col" data-group="سلامة الغذاء">
-            <a href="reader.html?file=practices" aria-label="اقرأ الممارسات الخاطئة" class="relative block aspect-[3/4] max-h-64 overflow-hidden bg-cream-100 dark:bg-slate-800">
-              <img src="thumbnails/practices.jpg" width="163" height="230" alt="غلاف الممارسات الخاطئة" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-              <span class="absolute top-3 right-3 px-2.5 py-1 rounded-lg text-xs font-bold bg-amber-700/90 text-white backdrop-blur-sm">سلامة الغذاء</span>
-              <span class="absolute bottom-3 left-3 px-2.5 py-1 rounded-lg text-xs font-bold bg-white/90 dark:bg-slate-950/90 text-slate-800 dark:text-slate-200 shadow-sm">٦ صفحات</span>
+          <article class="material group bg-white dark:bg-slate-900 rounded-2xl border border-emerald-900/10 dark:border-emerald-400/15 overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col">
+            <a href="reader.html?file=practices" aria-label="اقرأ الممارسات الخاطئة" class="block aspect-[3/4] bg-white">
+              <img src="thumbnails/practices.jpg?v=guides" width="793" height="1048" alt="غلاف الممارسات الخاطئة" loading="lazy" class="w-full h-full object-contain">
             </a>
+            <div class="flex flex-wrap items-center justify-between gap-2 border-t border-slate-100 dark:border-slate-800 px-5 pt-3 text-xs font-bold text-slate-600 dark:text-slate-300">
+              <span>سلامة الغذاء</span>
+              <span>٦ صفحات</span>
+            </div>
             <div class="p-5 flex-1 flex flex-col justify-between">
               <div>
                 <h3 class="font-display font-bold text-lg text-emerald-950 dark:text-white group-hover:text-emerald-700 dark:group-hover:text-emerald-400 transition-colors">
@@ -241,12 +219,14 @@
           </article>
 
           <!-- 3. رموز المواد الكيميائية -->
-          <article class="material group bg-white dark:bg-slate-900 rounded-2xl border border-emerald-900/10 dark:border-emerald-400/15 overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col" data-group="بيئة العمل">
-            <a href="reader.html?file=chemicals" aria-label="اقرأ رموز المواد الكيميائية" class="relative block aspect-[3/4] max-h-64 overflow-hidden bg-cream-100 dark:bg-slate-800">
-              <img src="thumbnails/chemicals.jpg" width="163" height="230" alt="غلاف رموز المواد الكيميائية" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-              <span class="absolute top-3 right-3 px-2.5 py-1 rounded-lg text-xs font-bold bg-teal-800/90 text-white backdrop-blur-sm">بيئة العمل</span>
-              <span class="absolute bottom-3 left-3 px-2.5 py-1 rounded-lg text-xs font-bold bg-white/90 dark:bg-slate-950/90 text-slate-800 dark:text-slate-200 shadow-sm">صفحة واحدة</span>
+          <article class="material group bg-white dark:bg-slate-900 rounded-2xl border border-emerald-900/10 dark:border-emerald-400/15 overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col">
+            <a href="reader.html?file=chemicals" aria-label="اقرأ رموز المواد الكيميائية" class="block aspect-[3/4] bg-white">
+              <img src="thumbnails/chemicals.jpg?v=guides" width="793" height="1048" alt="غلاف رموز المواد الكيميائية" loading="lazy" class="w-full h-full object-contain">
             </a>
+            <div class="flex flex-wrap items-center justify-between gap-2 border-t border-slate-100 dark:border-slate-800 px-5 pt-3 text-xs font-bold text-slate-600 dark:text-slate-300">
+              <span>بيئة العمل</span>
+              <span>صفحة واحدة</span>
+            </div>
             <div class="p-5 flex-1 flex flex-col justify-between">
               <div>
                 <h3 class="font-display font-bold text-lg text-emerald-950 dark:text-white group-hover:text-emerald-700 dark:group-hover:text-emerald-400 transition-colors">
@@ -266,12 +246,14 @@
           </article>
 
           <!-- 4. علامات تفشي الإصابة بالآفات -->
-          <article class="material group bg-white dark:bg-slate-900 rounded-2xl border border-emerald-900/10 dark:border-emerald-400/15 overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col" data-group="بيئة العمل">
-            <a href="reader.html?file=pests" aria-label="اقرأ علامات تفشي الإصابة بالآفات" class="relative block aspect-[3/4] max-h-64 overflow-hidden bg-cream-100 dark:bg-slate-800">
-              <img src="thumbnails/pests.jpg" width="163" height="230" alt="غلاف علامات تفشي الإصابة بالآفات" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-              <span class="absolute top-3 right-3 px-2.5 py-1 rounded-lg text-xs font-bold bg-teal-800/90 text-white backdrop-blur-sm">بيئة العمل</span>
-              <span class="absolute bottom-3 left-3 px-2.5 py-1 rounded-lg text-xs font-bold bg-white/90 dark:bg-slate-950/90 text-slate-800 dark:text-slate-200 shadow-sm">صفحة واحدة</span>
+          <article class="material group bg-white dark:bg-slate-900 rounded-2xl border border-emerald-900/10 dark:border-emerald-400/15 overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col">
+            <a href="reader.html?file=pests" aria-label="اقرأ علامات تفشي الإصابة بالآفات" class="block aspect-[3/4] bg-white">
+              <img src="thumbnails/pests.jpg?v=guides" width="793" height="1048" alt="غلاف علامات تفشي الإصابة بالآفات" loading="lazy" class="w-full h-full object-contain">
             </a>
+            <div class="flex flex-wrap items-center justify-between gap-2 border-t border-slate-100 dark:border-slate-800 px-5 pt-3 text-xs font-bold text-slate-600 dark:text-slate-300">
+              <span>بيئة العمل</span>
+              <span>صفحة واحدة</span>
+            </div>
             <div class="p-5 flex-1 flex flex-col justify-between">
               <div>
                 <h3 class="font-display font-bold text-lg text-emerald-950 dark:text-white group-hover:text-emerald-700 dark:group-hover:text-emerald-400 transition-colors">
@@ -291,12 +273,14 @@
           </article>
 
           <!-- 5. فساد الأغذية -->
-          <article class="material group bg-white dark:bg-slate-900 rounded-2xl border border-emerald-900/10 dark:border-emerald-400/15 overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col" data-group="سلامة الغذاء">
-            <a href="reader.html?file=spoilage" aria-label="اقرأ فساد الأغذية" class="relative block aspect-[3/4] max-h-64 overflow-hidden bg-cream-100 dark:bg-slate-800">
-              <img src="thumbnails/spoilage.jpg" width="163" height="230" alt="غلاف فساد الأغذية" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-              <span class="absolute top-3 right-3 px-2.5 py-1 rounded-lg text-xs font-bold bg-amber-700/90 text-white backdrop-blur-sm">سلامة الغذاء</span>
-              <span class="absolute bottom-3 left-3 px-2.5 py-1 rounded-lg text-xs font-bold bg-white/90 dark:bg-slate-950/90 text-slate-800 dark:text-slate-200 shadow-sm">صفحة واحدة</span>
+          <article class="material group bg-white dark:bg-slate-900 rounded-2xl border border-emerald-900/10 dark:border-emerald-400/15 overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col">
+            <a href="reader.html?file=spoilage" aria-label="اقرأ فساد الأغذية" class="block aspect-[3/4] bg-white">
+              <img src="thumbnails/spoilage.jpg?v=guides" width="793" height="1048" alt="غلاف فساد الأغذية" loading="lazy" class="w-full h-full object-contain">
             </a>
+            <div class="flex flex-wrap items-center justify-between gap-2 border-t border-slate-100 dark:border-slate-800 px-5 pt-3 text-xs font-bold text-slate-600 dark:text-slate-300">
+              <span>سلامة الغذاء</span>
+              <span>صفحة واحدة</span>
+            </div>
             <div class="p-5 flex-1 flex flex-col justify-between">
               <div>
                 <h3 class="font-display font-bold text-lg text-emerald-950 dark:text-white group-hover:text-emerald-700 dark:group-hover:text-emerald-400 transition-colors">
@@ -316,12 +300,14 @@
           </article>
 
           <!-- 6. نظافة اليدين -->
-          <article class="material group bg-white dark:bg-slate-900 rounded-2xl border border-emerald-900/10 dark:border-emerald-400/15 overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col" data-group="النظافة الشخصية">
-            <a href="reader.html?file=hands" aria-label="اقرأ نظافة اليدين" class="relative block aspect-[3/4] max-h-64 overflow-hidden bg-cream-100 dark:bg-slate-800">
-              <img src="thumbnails/hands.jpg" width="163" height="230" alt="غلاف نظافة اليدين" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-              <span class="absolute top-3 right-3 px-2.5 py-1 rounded-lg text-xs font-bold bg-emerald-900/85 text-white backdrop-blur-sm">النظافة الشخصية</span>
-              <span class="absolute bottom-3 left-3 px-2.5 py-1 rounded-lg text-xs font-bold bg-white/90 dark:bg-slate-950/90 text-slate-800 dark:text-slate-200 shadow-sm">صفحة واحدة</span>
+          <article class="material group bg-white dark:bg-slate-900 rounded-2xl border border-emerald-900/10 dark:border-emerald-400/15 overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col">
+            <a href="reader.html?file=hands" aria-label="اقرأ نظافة اليدين" class="block aspect-[3/4] bg-white">
+              <img src="thumbnails/hands.jpg?v=guides" width="793" height="1048" alt="غلاف نظافة اليدين" loading="lazy" class="w-full h-full object-contain">
             </a>
+            <div class="flex flex-wrap items-center justify-between gap-2 border-t border-slate-100 dark:border-slate-800 px-5 pt-3 text-xs font-bold text-slate-600 dark:text-slate-300">
+              <span>النظافة الشخصية</span>
+              <span>صفحة واحدة</span>
+            </div>
             <div class="p-5 flex-1 flex flex-col justify-between">
               <div>
                 <h3 class="font-display font-bold text-lg text-emerald-950 dark:text-white group-hover:text-emerald-700 dark:group-hover:text-emerald-400 transition-colors">
@@ -341,12 +327,14 @@
           </article>
 
           <!-- 7. البكتيريا المسببة للتسمم الغذائي -->
-          <article class="material group bg-white dark:bg-slate-900 rounded-2xl border border-emerald-900/10 dark:border-emerald-400/15 overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col" data-group="سلامة الغذاء">
-            <a href="reader.html?file=bacteria" aria-label="اقرأ البكتيريا المسببة للتسمم الغذائي" class="relative block aspect-[3/4] max-h-64 overflow-hidden bg-cream-100 dark:bg-slate-800">
-              <img src="thumbnails/bacteria.jpg" width="163" height="230" alt="غلاف البكتيريا المسببة للتسمم الغذائي" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-              <span class="absolute top-3 right-3 px-2.5 py-1 rounded-lg text-xs font-bold bg-amber-700/90 text-white backdrop-blur-sm">سلامة الغذاء</span>
-              <span class="absolute bottom-3 left-3 px-2.5 py-1 rounded-lg text-xs font-bold bg-white/90 dark:bg-slate-950/90 text-slate-800 dark:text-slate-200 shadow-sm">صفحتان</span>
+          <article class="material group bg-white dark:bg-slate-900 rounded-2xl border border-emerald-900/10 dark:border-emerald-400/15 overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col">
+            <a href="reader.html?file=bacteria" aria-label="اقرأ البكتيريا المسببة للتسمم الغذائي" class="block aspect-[3/4] bg-white">
+              <img src="thumbnails/bacteria.jpg?v=guides" width="793" height="1048" alt="غلاف البكتيريا المسببة للتسمم الغذائي" loading="lazy" class="w-full h-full object-contain">
             </a>
+            <div class="flex flex-wrap items-center justify-between gap-2 border-t border-slate-100 dark:border-slate-800 px-5 pt-3 text-xs font-bold text-slate-600 dark:text-slate-300">
+              <span>سلامة الغذاء</span>
+              <span>صفحتان</span>
+            </div>
             <div class="p-5 flex-1 flex flex-col justify-between">
               <div>
                 <h3 class="font-display font-bold text-lg text-emerald-950 dark:text-white group-hover:text-emerald-700 dark:group-hover:text-emerald-400 transition-colors">
@@ -366,12 +354,14 @@
           </article>
 
           <!-- 8. التنظيف والتطهير باستخدام الحوض الثلاثي -->
-          <article class="material group bg-white dark:bg-slate-900 rounded-2xl border border-emerald-900/10 dark:border-emerald-400/15 overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col" data-group="بيئة العمل">
-            <a href="reader.html?file=sink" aria-label="اقرأ التنظيف والتطهير باستخدام الحوض الثلاثي" class="relative block aspect-[3/4] max-h-64 overflow-hidden bg-cream-100 dark:bg-slate-800">
-              <img src="thumbnails/sink.jpg" width="163" height="230" alt="غلاف التنظيف والتطهير باستخدام الحوض الثلاثي" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-              <span class="absolute top-3 right-3 px-2.5 py-1 rounded-lg text-xs font-bold bg-teal-800/90 text-white backdrop-blur-sm">بيئة العمل</span>
-              <span class="absolute bottom-3 left-3 px-2.5 py-1 rounded-lg text-xs font-bold bg-white/90 dark:bg-slate-950/90 text-slate-800 dark:text-slate-200 shadow-sm">صفحة واحدة</span>
+          <article class="material group bg-white dark:bg-slate-900 rounded-2xl border border-emerald-900/10 dark:border-emerald-400/15 overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col">
+            <a href="reader.html?file=sink" aria-label="اقرأ التنظيف والتطهير باستخدام الحوض الثلاثي" class="block aspect-[3/4] bg-white">
+              <img src="thumbnails/sink.jpg?v=guides" width="793" height="1048" alt="غلاف التنظيف والتطهير باستخدام الحوض الثلاثي" loading="lazy" class="w-full h-full object-contain">
             </a>
+            <div class="flex flex-wrap items-center justify-between gap-2 border-t border-slate-100 dark:border-slate-800 px-5 pt-3 text-xs font-bold text-slate-600 dark:text-slate-300">
+              <span>بيئة العمل</span>
+              <span>صفحة واحدة</span>
+            </div>
             <div class="p-5 flex-1 flex flex-col justify-between">
               <div>
                 <h3 class="font-display font-bold text-lg text-emerald-950 dark:text-white group-hover:text-emerald-700 dark:group-hover:text-emerald-400 transition-colors">
@@ -402,7 +392,6 @@
         <div class="text-center max-w-2xl mx-auto mb-14">
           <span class="text-xs font-extrabold uppercase tracking-wider text-gold-600 dark:text-gold-400 block mb-2">التدريب والاختبار الذاتي</span>
           <h2 id="practice-title" class="font-display text-3xl sm:text-4xl font-black text-emerald-950 dark:text-white">بطاقات وأسئلة المراجعة</h2>
-          <p class="text-slate-600 dark:text-slate-400 mt-3">اختبر معلوماتك وثبّت مفاهيم سلامة الغذاء من خلال نظام المراجعة الذكي والأسئلة التطبيقية الشاملة.</p>
         </div>
 
         <div class="max-w-5xl mx-auto">
