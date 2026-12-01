@@ -22,7 +22,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="theme.css?v=temperatures">
+  <link rel="stylesheet" href="theme.css?v=guides">
   <script src="library.js?v=guides" defer></script>
 </head>
 
@@ -57,7 +57,6 @@
           <nav aria-label="التنقل الرئيسي" class="flex flex-wrap items-center gap-1">
             <a href="#library" class="px-3 py-2 rounded-xl text-sm font-bold text-slate-700 dark:text-slate-200 hover:bg-emerald-50 dark:hover:bg-emerald-900/40 hover:text-emerald-700 dark:hover:text-emerald-300 transition-colors">الملفات</a>
             <a href="#practice" class="px-3 py-2 rounded-xl text-sm font-bold text-slate-700 dark:text-slate-200 hover:bg-emerald-50 dark:hover:bg-emerald-900/40 hover:text-emerald-700 dark:hover:text-emerald-300 transition-colors">المراجعة</a>
-            <a href="#temperatures" class="px-3 py-2 rounded-xl text-sm font-bold text-slate-700 dark:text-slate-200 hover:bg-emerald-50 dark:hover:bg-emerald-900/40 hover:text-emerald-700 dark:hover:text-emerald-300 transition-colors">درجات الحرارة</a>
           </nav>
 
           <!-- زر تبديل الوضع الليلي / النهاري -->
@@ -384,48 +383,6 @@
     </section>
 
     <!-- 4. قسم المراجعة التفاعلية (البطاقات + الأسئلة + بطاقة معاينة قابلة للقلب) -->
-    <section id="temperatures" aria-labelledby="temperatures-title" class="py-16 sm:py-20 bg-white/60 dark:bg-slate-900/40 border-y border-emerald-900/10 dark:border-emerald-400/10">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <h2 id="temperatures-title" class="font-display text-3xl sm:text-4xl font-black text-emerald-950 dark:text-white mb-6">درجات الحرارة والقياس</h2>
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-          <article class="rounded-2xl border border-emerald-900/10 dark:border-emerald-400/15 bg-white dark:bg-slate-900 p-5 sm:p-8">
-            <h3 class="font-display text-2xl font-black text-emerald-950 dark:text-white">النطاقات الحرارية</h3>
-            <dl class="mt-4 space-y-4 text-sm leading-relaxed">
-              <div><dt class="font-bold">التجميد والتبريد</dt><dd class="mt-1 text-slate-600 dark:text-slate-300">التجميد عند ‎−١٨°م أو أقل يوقف التكاثر مؤقتًا. التبريد عند ٤°م أو أقل يبطئ النمو.</dd></div>
-              <div><dt class="font-bold">منطقة الخطر</dt><dd class="mt-1 text-slate-600 dark:text-slate-300">من ٥°م إلى ٦٣°م في الملف التدريبي. قرابة ٣٧°م مناسبة لنمو أنواع كثيرة من البكتيريا.</dd></div>
-              <div><dt class="font-bold">الحرارة المرتفعة</dt><dd class="mt-1 text-slate-600 dark:text-slate-300">تتوقف أنواع كثيرة عن النمو فوق ٦٣°م. حرارة ٧٥°م فأعلى تساعد في القضاء على معظم البكتيريا النشطة عند تطبيق الزمن المناسب.</dd></div>
-            </dl>
-          </article>
-          <article class="rounded-2xl border border-emerald-900/10 dark:border-emerald-400/15 bg-white dark:bg-slate-900 p-5 sm:p-8">
-            <h3 class="font-display text-2xl font-black text-emerald-950 dark:text-white">حرارة تداول الغذاء</h3>
-            <dl class="mt-4 space-y-4 text-sm leading-relaxed">
-              <div><dt class="font-bold">النقل والتخزين</dt><dd class="mt-1 text-slate-600 dark:text-slate-300">المجمدات ‎−١٨°م أو أقل، ونقل المبردات أقل من ٥°م، وتخزينها عند ٤°م أو أقل. البيض النيء ٥°م أو أقل، والتخزين الجاف حتى ٢٥°م.</dd></div>
-              <div><dt class="font-bold">الطهي والتقديم</dt><dd class="mt-1 text-slate-600 dark:text-slate-300">في الملف التدريبي، الطهي عند ٧٥°م لمدة ٣٠ ثانية في أسمك جزء، وإعادة التسخين فوق ٨٢°م، وحفظ الساخن عند ٦٣°م أو أكثر.</dd></div>
-              <div><dt class="font-bold">العرض البارد</dt><dd class="mt-1 text-slate-600 dark:text-slate-300">يذكر الملف ٨°م أو أقل للعرض البارد. وتوصي هيئة الغذاء والدواء بحفظ الطعام البارد عند ٥°م أو أقل.</dd></div>
-              <div><dt class="font-bold">غسل الأدوات وتطهيرها</dt><dd class="mt-1 text-slate-600 dark:text-slate-300">ماء الغسل نحو ٥٠°م. ومن أمثلة التطهير الحراري الواردة في الملف ٧٥°م لمدة ٣٠ ثانية أو ٨٢°م لمدة ١٠ ثوانٍ.</dd></div>
-            </dl>
-          </article>
-          <article class="rounded-2xl border border-emerald-900/10 dark:border-emerald-400/15 bg-white dark:bg-slate-900 p-5 sm:p-8">
-            <h3 class="font-display text-2xl font-black text-emerald-950 dark:text-white">المدد والمسافات</h3>
-            <dl class="mt-4 space-y-4 text-sm leading-relaxed">
-              <div><dt class="font-bold">غسل اليدين والتبريد</dt><dd class="mt-1 text-slate-600 dark:text-slate-300">افرك اليدين بالماء والصابون ٢٠ ثانية على الأقل. يذكر الملف تبريد الغذاء الساخن إلى أقل من ٥°م خلال ساعة ونصف إلى ساعتين.</dd></div>
-              <div><dt class="font-bold">انتظار استقرار القراءة</dt><dd class="mt-1 text-slate-600 dark:text-slate-300">من ١٥ إلى ٢٠ ثانية للأغذية الصلبة، ومن ٣٠ إلى ٤٥ ثانية عند القياس بين عبوتين مجمدتين، وفق الملف.</dd></div>
-              <div><dt class="font-bold">الأرفف وعمق المسبار</dt><dd class="mt-1 text-slate-600 dark:text-slate-300">ارفع الأرفف عن الأرض ١٥ سم على الأقل. يذكر الملف عمق ٢٫٥ سم للغذاء الصلب و٥ سم على الأقل للسوائل بعد تحريكها.</dd></div>
-            </dl>
-          </article>
-          <article class="rounded-2xl border border-emerald-900/10 dark:border-emerald-400/15 bg-white dark:bg-slate-900 p-5 sm:p-8">
-            <h3 class="font-display text-2xl font-black text-emerald-950 dark:text-white">استخدام مقياس الحرارة</h3>
-            <dl class="mt-4 space-y-4 text-sm leading-relaxed">
-              <div><dt class="font-bold">جهّز المسبار</dt><dd class="mt-1 text-slate-600 dark:text-slate-300">افحص الجهاز ومعايرته، ونظّف المسبار وطهّره قبل القياس وبعده.</dd></div>
-              <div><dt class="font-bold">اختر طريقة القياس</dt><dd class="mt-1 text-slate-600 dark:text-slate-300">المسبار يقيس الحرارة الداخلية في أسمك جزء بعيدًا عن العظم أو الوعاء. مقياس الأشعة تحت الحمراء يقيس السطح فقط.</dd></div>
-              <div><dt class="font-bold">سجّل النتائج</dt><dd class="mt-1 text-slate-600 dark:text-slate-300">دوّن القراءات عند الاستلام والتخزين والطهي والتبريد في سجل درجات الحرارة.</dd></div>
-            </dl>
-          </article>
-        </div>
-        <p class="mt-4 text-sm text-slate-600 dark:text-slate-300">الأرقام ملخّصة من الملف التدريبي. اتبع الاشتراطات المعتمدة للمنتج وطريقة الحفظ في منشأتك. <a class="underline font-bold" href="https://www.sfda.gov.sa/ar/news/17778">إرشادات هيئة الغذاء والدواء</a></p>
-      </div>
-    </section>
-
     <section id="practice" aria-labelledby="practice-title" class="py-16 sm:py-24">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
