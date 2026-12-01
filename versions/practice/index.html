@@ -341,6 +341,11 @@ const QUESTIONS_DB = [{"id": 1, "cat": 1, "type": "tf", "text": "«حتى لو �
             const statusVal = document.getElementById('filter-status').value;
             const searchVal = document.getElementById('filter-search').value.trim().toLowerCase();
 
+            const normalizedNumber = searchVal.replace(/[٠-٩۰-۹]/g, digit =>
+                String('٠١٢٣٤٥٦٧٨٩۰۱۲۳۴۵۶۷۸۹'.indexOf(digit) % 10)
+            );
+            const questionId = /^\d+$/.test(normalizedNumber) ? Number(normalizedNumber) : null;
+
             filteredQuestions = QUESTIONS_DB.filter(q => {
                 if (catVal === 'new' ? q.id <= 200 : catVal !== 'all' && String(q.cat) !== catVal) return false;
                 if (typeVal !== 'all' && q.type !== typeVal) return false;
@@ -353,16 +358,20 @@ const QUESTIONS_DB = [{"id": 1, "cat": 1, "type": "tf", "text": "«حتى لو �
                 if (statusVal === 'correct' && !isCorrect) return false;
                 if (statusVal === 'wrong' && (!isSubmitted || isCorrect)) return false;
 
-                if (searchVal) {
-                    const matchId = String(q.id) === searchVal;
+                if (searchVal && questionId === null) {
                     const matchText = q.text.toLowerCase().includes(searchVal);
                     const matchOpt = q.options.some(o => o.toLowerCase().includes(searchVal));
-                    if (!matchId && !matchText && !matchOpt) return false;
+                    if (!matchText && !matchOpt) return false;
                 }
                 return true;
             });
 
             currentIndex = 0;
+            if (questionId !== null) {
+                const targetIndex = filteredQuestions.findIndex(q => q.id === questionId);
+                if (targetIndex >= 0) currentIndex = targetIndex;
+                else filteredQuestions = [];
+            }
             isFlipped = false;
             document.getElementById('filter-summary').textContent = `يتم عرض ${filteredQuestions.length} من أصل ${QUESTIONS_DB.length} سؤال`;
             updateStats();
