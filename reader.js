@@ -7,7 +7,7 @@ if (file) {
   const preview = document.querySelector('#preview');
   const path = 'materials/' + id + '.pdf';
   titleElement.textContent = title;
-  document.title = title + ' | مكتبة التثقيف الصحي';
+  document.title = title + ' | مكتبة التثقيف الصحي في منشآت الغذاء';
   document.querySelector('#page-count').textContent = pages === 1 ? 'صفحة واحدة' : pages === 2 ? 'صفحتان' : new Intl.NumberFormat('ar-SA').format(pages) + (pages > 10 ? ' صفحة' : ' صفحات');
   document.querySelector('#open').href = path;
   const download = document.querySelector('#download');
